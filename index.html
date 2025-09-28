@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Profil Pribadi</title>
+        <link rel="stylesheet" href="style.css"
+    </head>
+    <body>
+        <h1>Profil Pribadi</h1>
+
+        <div class="profile-section">
+            <!-- Media-->
+            <div class="item-foto">
+                <!--Teks diatas foto-->
+                <strong>Foto Profil</strong><br>
+                <img width="200" height="200" src="fotoprofile.jpeg" alt="Foto Profil">
+            </div>
+
+            <div class="item-video">
+                <!--Teks diatas video-->
+                <strong>Video Perkenalan</strong><br>
+                <video width="300" controls>
+                    <source src="videoperkenalan.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <h2>Tentang Saya</h2>
+        <p>Halo! Saya adalah seorang pengembang web antusias dengan passion di bidang teknologi dan desain kreatif.</p>
+        
+        <h2>Keterampilan</h2>
+        <table>
+            <tr>
+                <th align="left"><strong>Keterampilan</strong></th>
+                <th align="left"><strong>Tingkat</strong></th>
+            </tr>
+            
+            <tr>
+                <td>HTML/CSS</td>
+                <td>Mahir</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Menengah</td>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>Pemula</td>
+            </tr>
+            </table>
+
+        <h2>Hubungi Saya</h2>
+
+        <form action="#" method="post">
+
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="pesan">Pesan:</label>
+
+            <textarea id="pesan" name="pesan" rows="4" required></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+
+        <h2>Media Sosial</h2>
+
+        <div class="social-links">
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            <a href="https://github.com" target="_blank">GitHub</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+        </div>
+    </body>
+</html>
